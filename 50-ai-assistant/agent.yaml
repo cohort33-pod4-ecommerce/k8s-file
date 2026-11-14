@@ -72,7 +72,7 @@ spec:
             - name: VCR_MATCH_THRESHOLD
               value: "0.85"
             - name: LLM_MODEL
-              value: claude-opus-5-5 # or claude-haiku-5-5 (much cheaper)
+              value: claude-haiku-5-5
             - name: ANTHROPIC_BASE_URL
               value: https://api.anthropic.com
             - name: LLM_TLS_VERIFY
