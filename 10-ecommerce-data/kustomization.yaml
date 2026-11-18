@@ -19,6 +19,7 @@ configMapGenerator:
     files:
       - config/01-init.sql
       - config/02-set-passwords.sh
+      - config/03-cars-catalog.sql
 
 # Secret "postgres-secrets" is NOT stored in Git - create it with
 # create-secrets.sh before the first sync.
