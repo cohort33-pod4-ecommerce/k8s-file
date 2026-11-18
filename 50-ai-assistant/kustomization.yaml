@@ -26,8 +26,8 @@ configMapGenerator:
 # Image tags - updated automatically by the ecommerce-final-project pipeline
 images:
   - name: 563921150649.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/agent
-    newTag: "6"
+    newTag: "7"
   - name: 563921150649.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/chatbot
-    newTag: "6"
+    newTag: "7"
   - name: 563921150649.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/mcp
-    newTag: "6"
+    newTag: "7"
