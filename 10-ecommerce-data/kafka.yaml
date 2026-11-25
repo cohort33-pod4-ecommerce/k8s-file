@@ -72,8 +72,8 @@ spec:
             - name: OTEL_EXPERIMENTAL_SDK_TELEMETRY_VERSION
               value: latest
           resources:
-            requests: { cpu: 100m, memory: 512Mi }
-            limits: { memory: 640Mi }
+            requests: { cpu: 100m, memory: 768Mi }
+            limits: { memory: 1Gi }
           readinessProbe:
             tcpSocket: { port: plaintext }
             initialDelaySeconds: 20
